@@ -1,6 +1,6 @@
 Welcome to the things-to-buy wiki!
 
-[See primary page in the DoES wiki: https://github.com/DoESLiverpool/wiki/wiki/Things-to-Buy]
+[See primary page in the DoES wiki: [https://github.com/DoESLiverpool/wiki/wiki/Things-to-Buy](https://github.com/DoESLiverpool/wiki/wiki/Things-to-Buy)]
 
 The idea is that we can automate tracking of the consumable items that we periodically need to replace at DoES.
 
