@@ -16,3 +16,11 @@ The process is something like this:
 
 - after replacing the needed item the issue can then be closed.
 
+You can create a QR code for editing, e.g. with Inkscape using a node-red flow here
+
+http://nodered.dynamicdevices.co.uk:1880/qrcode?text=http://tr.im/1bRyy?item=$THING
+
+Where $THING is the thing that needs to be bought.
+
+Alternatively you can use the QR Codifier application installed on DoES Sophia PC or available [here](https://github.com/DynamicDevices/qrcodifier)
+
